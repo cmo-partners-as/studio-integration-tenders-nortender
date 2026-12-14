@@ -1,0 +1,11 @@
+{
+  "slug": "tenders-nortender",
+  "name": "Public tenders: Doffin, Prozorro, Artifik",
+  "category": "registries",
+  "summary": "Where public tenders are published in Norway and Ukraine, and the easy way: email alerts from NorTender.",
+  "usedIn": ["NorTender"],
+  "language": "none (README only)",
+  "needs": [],
+  "deployable": false,
+  "cta": "https://app.nortender.no"
+}
