@@ -55,3 +55,7 @@ Nothing to deploy. `catalog.json` marks this entry as `"deployable": false` and 
 ## License
 
 MIT, CMO Partners AS.
+
+## Credit
+
+Built by CMO Partners. **Used in:** [NorTender](https://nortender.no/).
